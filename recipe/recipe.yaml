@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.5"
+  version: "0.7.6"
   # Upstream alex-pinkus/tree-sitter-swift ships TWO parallel tag schemes:
   # `vX.Y.Z` (clean source, no src/parser.c — would require tree-sitter CLI
   # + nodejs to run `tree-sitter generate`) and `X.Y.Z-with-generated-files`
@@ -16,7 +16,7 @@ package:
 
 source:
   url: https://github.com/alex-pinkus/tree-sitter-swift/archive/refs/tags/${{ tag }}.tar.gz
-  sha256: 19af51471e48ffa8f7291fa1c87c3cae857cc8ba737bf9c4ffcd63a1203a5f16
+  sha256: abe17b4478ada9b302da538386ffc60ba2d70b56f8f0b8c612bf8a1c70bb34ce
 
 build:
   number: 0
